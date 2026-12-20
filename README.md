@@ -1,11 +1,12 @@
-# Text-to-Image Application
+# Application Preview
 
-A modern full-stack application that generates images from text prompts using Hugging Face's Inference API.
+NovaArt is an AI-powered text-to-image generator built using React,
+FastAPI, and Stable Diffusion.
 
 ## Project Structure
 
 ```
-text-to-image-app/
+NovaArt-AI-Image-Generator/
 │
 ├── backend/                # FastAPI backend
 │   ├── app/
@@ -54,3 +55,5 @@ text-to-image-app/
    ```bash
    npm run dev
    ```
+
+
