@@ -56,4 +56,6 @@ NovaArt-AI-Image-Generator/
    npm run dev
    ```
 
+### ✨ Generated Image Preview
 
+![NovaArt-AI-Image-Generator](screenshots/novaart-preview.png)
