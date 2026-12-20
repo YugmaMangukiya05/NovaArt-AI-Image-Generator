@@ -58,4 +58,4 @@ NovaArt-AI-Image-Generator/
 
 ### ✨ Generated Image Preview
 
-![NovaArt-AI-Image-Generator](Screenshots/novaart-preview.png)
+![NovaArt-AI-Image-Generator](Screenshot/novaart-preview.png)
